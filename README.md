@@ -371,6 +371,7 @@ Restart the server — the tool will be registered automatically.
 | 5 | Browser automation (Playwright) + video download (yt-dlp) | ✅ |
 | 6 | Video dubbing pipeline (batch CLI, 6-stage) | ✅ |
 | 7 | Polish + extensions | 🔄 In progress |
+More tools are being added.
 
 ---
 
