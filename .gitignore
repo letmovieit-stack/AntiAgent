@@ -1,0 +1,53 @@
+# ============================================
+# AntiAgent — .gitignore
+# ============================================
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Video dubbing engine (separate project, has its own repo/setup)
+video-lang-convert/
+
+# Development history & personal notes
+history/
+ProjectA.txt
+Prompt.md
+YT video study.md
+
+# Environment & secrets
+.env
+
+# Runtime data (user-generated content)
+data/
+logs/
+
+# Google Drive sync
+.tmp.drivedownload/
+.tmp.driveupload/
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

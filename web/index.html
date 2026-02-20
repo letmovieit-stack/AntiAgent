@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1">
+    <title>AntiAgent — AI Assistant</title>
+    <meta name="description" content="Private local AI automation server chat interface">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">AntiAgent</span>
+                </div>
+                <span class="version">v0.1</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-view="chat">
+                    <span class="nav-icon">💬</span> Chat
+                </a>
+                <a href="#" class="nav-item" data-view="tools">
+                    <span class="nav-icon">🔧</span> Tools
+                </a>
+                <a href="#" class="nav-item" data-view="tasks">
+                    <span class="nav-icon">📋</span> Tasks
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="status-dot" id="statusDot"></div>
+                <span class="status-text" id="statusText">Checking...</span>
+            </div>
+        </aside>
+
+        <!-- Main content -->
+        <main class="main">
+            <!-- Chat view -->
+            <div class="view active" id="chatView">
+                <div class="chat-header">
+                    <h1>Chat</h1>
+                    <button class="btn-clear" id="clearChat" title="Clear chat">🗑️</button>
+                </div>
+                <div class="messages" id="messages">
+                    <div class="message system">
+                        <div class="message-content">
+                            <p>Welcome to <strong>AntiAgent</strong>. I'm your private AI assistant running locally.</p>
+                            <p>Try asking me a question, or request a tool action like "Create a file called notes.txt".</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="input-area">
+                    <textarea id="messageInput" placeholder="Type your message..." rows="1"></textarea>
+                    <button class="btn-send" id="sendBtn">
+                        <span>Send</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tools view -->
+            <div class="view" id="toolsView">
+                <div class="chat-header"><h1>Registered Tools</h1></div>
+                <div class="tools-list" id="toolsList">
+                    <p class="loading">Loading tools...</p>
+                </div>
+            </div>
+
+            <!-- Tasks view -->
+            <div class="view" id="tasksView">
+                <div class="chat-header"><h1>Task Queue</h1></div>
+                <div class="tasks-list" id="tasksList">
+                    <p class="loading">Loading tasks...</p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
